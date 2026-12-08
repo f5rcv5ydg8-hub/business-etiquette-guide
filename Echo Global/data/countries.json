@@ -1,0 +1,1010 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-11-16",
+  "title": {
+    "zh": "Echo Global 商务文化资料库",
+    "en": "Echo Global Business Culture Database"
+  },
+  "scopeNote": {
+    "zh": "文化习惯因个人、组织和场合而异。这些资料用于准备与提问，不能替代观察和沟通。",
+    "en": "Practices vary by individual, organisation, and context. Use these notes to prepare questions, then observe and ask."
+  },
+  "map": {
+    "source": "Natural Earth 1:110m Admin 0 Countries",
+    "url": "https://www.naturalearthdata.com/",
+    "license": "public domain",
+    "projection": "Miller (existing site map)",
+    "coordinates": "WGS84 longitude / latitude",
+    "coordinateNote": "Representative WGS84 points; the existing map keeps its original projected MAP_PINS."
+  },
+  "countries": [
+    {
+      "id": "CN",
+      "iso": "CHN",
+      "name": {
+        "zh": "中国",
+        "en": "China"
+      },
+      "region": {
+        "zh": "亚洲",
+        "en": "Asia"
+      },
+      "regionId": "asia",
+      "coordinates": {
+        "longitude": 104,
+        "latitude": 35
+      },
+      "tips": [
+        {
+          "id": "cn-1",
+          "heading": {
+            "zh": "关系建立",
+            "en": "Relationships"
+          },
+          "text": {
+            "zh": "初次合作可安排见面，给建立信任留出时间。",
+            "en": "Face-to-face contact can help establish trust before a new partnership."
+          },
+          "sourceIds": [
+            "cn-01"
+          ],
+          "kind": "source-summary"
+        },
+        {
+          "id": "cn-2",
+          "heading": {
+            "zh": "名片交换",
+            "en": "Business cards"
+          },
+          "text": {
+            "zh": "递接名片时使用双手，收到后先认真看一看。",
+            "en": "Offer and receive cards with both hands, then take a moment to read them."
+          },
+          "sourceIds": [
+            "cn-01"
+          ],
+          "kind": "source-summary"
+        },
+        {
+          "id": "cn-3",
+          "heading": {
+            "zh": "联系方式",
+            "en": "Contact details"
+          },
+          "text": {
+            "zh": "纸质名片仍有用，也要准备通过微信交换联系信息。",
+            "en": "Carry cards, while being ready to exchange contact details through WeChat."
+          },
+          "sourceIds": [
+            "cn-01"
+          ],
+          "kind": "source-summary"
+        }
+      ],
+      "sources": [
+        {
+          "id": "cn-01",
+          "title": "China — Business Travel",
+          "publisher": "U.S. International Trade Administration",
+          "url": "https://www.trade.gov/country-commercial-guides/china-business-travel",
+          "published": "2025-09-25",
+          "accessed": "2026-11-16"
+        }
+      ],
+      "reviewedAt": "2026-11-16",
+      "status": "editorial-draft"
+    },
+    {
+      "id": "JP",
+      "iso": "JPN",
+      "name": {
+        "zh": "日本",
+        "en": "Japan"
+      },
+      "region": {
+        "zh": "亚洲",
+        "en": "Asia"
+      },
+      "regionId": "asia",
+      "coordinates": {
+        "longitude": 138,
+        "latitude": 37
+      },
+      "tips": [
+        {
+          "id": "jp-1",
+          "heading": {
+            "zh": "初次见面",
+            "en": "First meetings"
+          },
+          "text": {
+            "zh": "初次会面保持正式，称呼可使用姓氏，轻微鞠躬回应对方。",
+            "en": "Begin formally, use family names, and acknowledge a bow with a small bow."
+          },
+          "sourceIds": [
+            "jp-01"
+          ],
+          "kind": "source-summary"
+        },
+        {
+          "id": "jp-2",
+          "heading": {
+            "zh": "名片准备",
+            "en": "Business cards"
+          },
+          "text": {
+            "zh": "准备带职位的名片，中日或英日双语版本有助于介绍身份。",
+            "en": "Bring cards showing your role; bilingual cards can help with introductions."
+          },
+          "sourceIds": [
+            "jp-01"
+          ],
+          "kind": "source-summary"
+        },
+        {
+          "id": "jp-3",
+          "heading": {
+            "zh": "合作节奏",
+            "en": "Decision-making"
+          },
+          "text": {
+            "zh": "为内部协商和持续跟进留出时间，不预期几次会面就能成交。",
+            "en": "Allow time for internal consultation and follow-up rather than expecting an immediate deal."
+          },
+          "sourceIds": [
+            "jp-01"
+          ],
+          "kind": "source-summary"
+        }
+      ],
+      "sources": [
+        {
+          "id": "jp-01",
+          "title": "Japan — Business Travel",
+          "publisher": "U.S. International Trade Administration",
+          "url": "https://www.trade.gov/country-commercial-guides/japan-business-travel",
+          "published": "2025-11-18",
+          "accessed": "2026-11-16"
+        }
+      ],
+      "reviewedAt": "2026-11-16",
+      "status": "editorial-draft"
+    },
+    {
+      "id": "KR",
+      "iso": "KOR",
+      "name": {
+        "zh": "韩国",
+        "en": "South Korea"
+      },
+      "region": {
+        "zh": "亚洲",
+        "en": "Asia"
+      },
+      "regionId": "asia",
+      "coordinates": {
+        "longitude": 127.8,
+        "latitude": 36
+      },
+      "tips": [
+        {
+          "id": "kr-1",
+          "heading": {
+            "zh": "称呼与问候",
+            "en": "Names and greetings"
+          },
+          "text": {
+            "zh": "初次见面使用姓氏和职务；握手通常较轻柔。",
+            "en": "Use a family name and title initially; handshakes are often gentle."
+          },
+          "sourceIds": [
+            "kr-01"
+          ],
+          "kind": "source-summary"
+        },
+        {
+          "id": "kr-2",
+          "heading": {
+            "zh": "名片交换",
+            "en": "Business cards"
+          },
+          "text": {
+            "zh": "双手递名片，收到后先阅读，再放在会议桌上。",
+            "en": "Exchange cards with both hands, read the card, and place it on the meeting table."
+          },
+          "sourceIds": [
+            "kr-01"
+          ],
+          "kind": "source-summary"
+        },
+        {
+          "id": "kr-3",
+          "heading": {
+            "zh": "会议安排",
+            "en": "Appointments"
+          },
+          "text": {
+            "zh": "提前约见并预留交通时间，避免未经介绍的突然拜访。",
+            "en": "Arrange introductions and appointments, and allow extra time for traffic."
+          },
+          "sourceIds": [
+            "kr-01"
+          ],
+          "kind": "source-summary"
+        }
+      ],
+      "sources": [
+        {
+          "id": "kr-01",
+          "title": "South Korea — Business Travel",
+          "publisher": "U.S. International Trade Administration",
+          "url": "https://www.trade.gov/country-commercial-guides/south-korea-business-travel",
+          "published": "2026-06-29",
+          "accessed": "2026-11-16"
+        }
+      ],
+      "reviewedAt": "2026-11-16",
+      "status": "editorial-draft"
+    },
+    {
+      "id": "SG",
+      "iso": "SGP",
+      "name": {
+        "zh": "新加坡",
+        "en": "Singapore"
+      },
+      "region": {
+        "zh": "亚洲",
+        "en": "Asia"
+      },
+      "regionId": "asia",
+      "coordinates": {
+        "longitude": 103.82,
+        "latitude": 1.35
+      },
+      "tips": [
+        {
+          "id": "sg-1",
+          "heading": {
+            "zh": "沟通方式",
+            "en": "Communication"
+          },
+          "text": {
+            "zh": "商务讨论通常直接，英语在商务环境中广泛使用。",
+            "en": "Business discussion is often straightforward, and English is widely used."
+          },
+          "sourceIds": [
+            "sg-01"
+          ],
+          "kind": "source-summary"
+        },
+        {
+          "id": "sg-2",
+          "heading": {
+            "zh": "姓名称呼",
+            "en": "Names"
+          },
+          "text": {
+            "zh": "不确定对方姓名结构时，可礼貌询问应当如何称呼。",
+            "en": "If unsure how a name is structured, politely ask how the person wishes to be addressed."
+          },
+          "sourceIds": [
+            "sg-01"
+          ],
+          "kind": "source-summary"
+        },
+        {
+          "id": "sg-3",
+          "heading": {
+            "zh": "名片交换",
+            "en": "Business cards"
+          },
+          "text": {
+            "zh": "名片往往在会面开始时交换；双手递出，电子名片也越来越常见。",
+            "en": "Cards are often exchanged at the start; use both hands and expect digital cards too."
+          },
+          "sourceIds": [
+            "sg-01"
+          ],
+          "kind": "source-summary"
+        }
+      ],
+      "sources": [
+        {
+          "id": "sg-01",
+          "title": "Singapore — Business Travel",
+          "publisher": "U.S. International Trade Administration",
+          "url": "https://www.trade.gov/country-commercial-guides/singapore-business-travel",
+          "published": "2024-01-05",
+          "accessed": "2026-11-16"
+        }
+      ],
+      "reviewedAt": "2026-11-16",
+      "status": "editorial-draft"
+    },
+    {
+      "id": "TH",
+      "iso": "THA",
+      "name": {
+        "zh": "泰国",
+        "en": "Thailand"
+      },
+      "region": {
+        "zh": "亚洲",
+        "en": "Asia"
+      },
+      "regionId": "asia",
+      "coordinates": {
+        "longitude": 100.5,
+        "latitude": 15.8
+      },
+      "tips": [
+        {
+          "id": "th-1",
+          "heading": {
+            "zh": "建立联系",
+            "en": "Introductions"
+          },
+          "text": {
+            "zh": "共同联系人或正式介绍有助于建立初次商务联系。",
+            "en": "An introduction through a known contact can help open a business relationship."
+          },
+          "sourceIds": [
+            "th-01"
+          ],
+          "kind": "source-summary"
+        },
+        {
+          "id": "th-2",
+          "heading": {
+            "zh": "沟通方式",
+            "en": "Communication"
+          },
+          "text": {
+            "zh": "尊重年龄与职务；对方可能用含蓄的方式表达否定。",
+            "en": "Respect age and seniority, and listen for indirect ways of expressing disagreement."
+          },
+          "sourceIds": [
+            "th-01"
+          ],
+          "kind": "source-summary"
+        },
+        {
+          "id": "th-3",
+          "heading": {
+            "zh": "处理分歧",
+            "en": "Disagreements"
+          },
+          "text": {
+            "zh": "保持耐心和冷静，避免当众令对方难堪。",
+            "en": "Stay patient and composed, and avoid embarrassing a counterpart in public."
+          },
+          "sourceIds": [
+            "th-01"
+          ],
+          "kind": "source-summary"
+        }
+      ],
+      "sources": [
+        {
+          "id": "th-01",
+          "title": "Thailand — Business Travel",
+          "publisher": "U.S. International Trade Administration",
+          "url": "https://www.trade.gov/country-commercial-guides/thailand-business-travel",
+          "published": "2026-04-21",
+          "accessed": "2026-11-16"
+        }
+      ],
+      "reviewedAt": "2026-11-16",
+      "status": "editorial-draft"
+    },
+    {
+      "id": "IN",
+      "iso": "IND",
+      "name": {
+        "zh": "印度",
+        "en": "India"
+      },
+      "region": {
+        "zh": "亚洲",
+        "en": "Asia"
+      },
+      "regionId": "asia",
+      "coordinates": {
+        "longitude": 79,
+        "latitude": 22
+      },
+      "tips": [
+        {
+          "id": "in-1",
+          "heading": {
+            "zh": "初次问候",
+            "en": "Greetings"
+          },
+          "text": {
+            "zh": "握手较常见，也有人使用双手合十的 namaste 问候。",
+            "en": "Handshakes are common; some people use a palms-together namaste greeting."
+          },
+          "sourceIds": [
+            "in-01"
+          ],
+          "kind": "source-summary"
+        },
+        {
+          "id": "in-2",
+          "heading": {
+            "zh": "关系建立",
+            "en": "Relationships"
+          },
+          "text": {
+            "zh": "持续建立声誉、融洽关系与善意，有助于商务合作。",
+            "en": "A good reputation, rapport, and goodwill help sustain business relationships."
+          },
+          "sourceIds": [
+            "in-01"
+          ],
+          "kind": "source-summary"
+        },
+        {
+          "id": "in-3",
+          "heading": {
+            "zh": "会议安排",
+            "en": "Appointments"
+          },
+          "text": {
+            "zh": "为行程变化留出余地，并认识到地区、语言和社群的差异。",
+            "en": "Allow flexibility in itineraries and recognise regional, linguistic, and community differences."
+          },
+          "sourceIds": [
+            "in-01"
+          ],
+          "kind": "source-summary"
+        }
+      ],
+      "sources": [
+        {
+          "id": "in-01",
+          "title": "India — Business Travel",
+          "publisher": "U.S. International Trade Administration",
+          "url": "https://www.trade.gov/country-commercial-guides/india-business-travel",
+          "published": "2026-04-20",
+          "accessed": "2026-11-16"
+        }
+      ],
+      "reviewedAt": "2026-11-16",
+      "status": "editorial-draft"
+    },
+    {
+      "id": "AE",
+      "iso": "ARE",
+      "name": {
+        "zh": "阿联酋",
+        "en": "United Arab Emirates"
+      },
+      "region": {
+        "zh": "中东",
+        "en": "Middle East"
+      },
+      "regionId": "middle-east",
+      "coordinates": {
+        "longitude": 54.5,
+        "latitude": 24.2
+      },
+      "tips": [
+        {
+          "id": "ae-1",
+          "heading": {
+            "zh": "商务着装",
+            "en": "Business attire"
+          },
+          "text": {
+            "zh": "选择专业、较为端庄的商务着装，观察具体公司的习惯。",
+            "en": "Choose professional, relatively modest business attire and observe the organisation."
+          },
+          "sourceIds": [
+            "ae-01"
+          ],
+          "kind": "source-summary"
+        },
+        {
+          "id": "ae-2",
+          "heading": {
+            "zh": "会议安排",
+            "en": "Appointments"
+          },
+          "text": {
+            "zh": "访客仍应准时，及时回复邮件，并为会议延期留出空间。",
+            "en": "Arrive punctually and answer correspondence promptly, while allowing for delays."
+          },
+          "sourceIds": [
+            "ae-01"
+          ],
+          "kind": "source-summary"
+        },
+        {
+          "id": "ae-3",
+          "heading": {
+            "zh": "接待礼仪",
+            "en": "Hospitality"
+          },
+          "text": {
+            "zh": "接到阿拉伯咖啡时用右手持杯；不想续杯时可轻晃杯子示意。",
+            "en": "Hold Arabic coffee in your right hand; a slight shake of the cup can signal no refill."
+          },
+          "sourceIds": [
+            "ae-01"
+          ],
+          "kind": "source-summary"
+        }
+      ],
+      "sources": [
+        {
+          "id": "ae-01",
+          "title": "United Arab Emirates — Business Travel",
+          "publisher": "U.S. International Trade Administration",
+          "url": "https://www.trade.gov/country-commercial-guides/united-arab-emirates-business-travel",
+          "published": "2025-08-25",
+          "accessed": "2026-11-16"
+        }
+      ],
+      "reviewedAt": "2026-11-16",
+      "status": "editorial-draft"
+    },
+    {
+      "id": "SA",
+      "iso": "SAU",
+      "name": {
+        "zh": "沙特阿拉伯",
+        "en": "Saudi Arabia"
+      },
+      "region": {
+        "zh": "中东",
+        "en": "Middle East"
+      },
+      "regionId": "middle-east",
+      "coordinates": {
+        "longitude": 45,
+        "latitude": 24
+      },
+      "tips": [
+        {
+          "id": "sa-1",
+          "heading": {
+            "zh": "关系建立",
+            "en": "Relationships"
+          },
+          "text": {
+            "zh": "合作通常需要先建立熟悉和信任，可能需要多次拜访。",
+            "en": "Trust and familiarity often precede business, sometimes requiring several visits."
+          },
+          "sourceIds": [
+            "sa-01"
+          ],
+          "kind": "source-summary"
+        },
+        {
+          "id": "sa-2",
+          "heading": {
+            "zh": "会议节奏",
+            "en": "Meeting rhythm"
+          },
+          "text": {
+            "zh": "为寒暄和较长会议预留时间；会面中可能穿插其他事务。",
+            "en": "Leave room for courtesies and longer meetings, which may include interruptions."
+          },
+          "sourceIds": [
+            "sa-01"
+          ],
+          "kind": "source-summary"
+        },
+        {
+          "id": "sa-3",
+          "heading": {
+            "zh": "接待礼仪",
+            "en": "Hospitality"
+          },
+          "text": {
+            "zh": "茶和沙特咖啡常用于接待；不再续咖啡时可轻晃杯子。",
+            "en": "Tea or Saudi coffee is often offered; gently moving the cup can signal no more coffee."
+          },
+          "sourceIds": [
+            "sa-01"
+          ],
+          "kind": "source-summary"
+        }
+      ],
+      "sources": [
+        {
+          "id": "sa-01",
+          "title": "Saudi Arabia — Business Travel",
+          "publisher": "U.S. International Trade Administration",
+          "url": "https://www.trade.gov/country-commercial-guides/saudi-arabia-business-travel",
+          "published": "2026-05-12",
+          "accessed": "2026-11-16"
+        }
+      ],
+      "reviewedAt": "2026-11-16",
+      "status": "editorial-draft"
+    },
+    {
+      "id": "US",
+      "iso": "USA",
+      "name": {
+        "zh": "美国",
+        "en": "United States"
+      },
+      "region": {
+        "zh": "美洲",
+        "en": "Americas"
+      },
+      "regionId": "americas",
+      "coordinates": {
+        "longitude": -98,
+        "latitude": 38
+      },
+      "tips": [
+        {
+          "id": "us-1",
+          "heading": {
+            "zh": "会议安排",
+            "en": "Appointments"
+          },
+          "text": {
+            "zh": "准时或稍早到达；商务讨论可能较快进入主题。",
+            "en": "Arrive on time or slightly early; meetings may move quickly to business."
+          },
+          "sourceIds": [
+            "us-01"
+          ],
+          "kind": "source-summary"
+        },
+        {
+          "id": "us-2",
+          "heading": {
+            "zh": "沟通方式",
+            "en": "Communication"
+          },
+          "text": {
+            "zh": "清晰说明自己的观点与目标，对事不对人的分歧并不罕见。",
+            "en": "State aims and views clearly; direct disagreement about ideas can be normal."
+          },
+          "sourceIds": [
+            "us-01"
+          ],
+          "kind": "source-summary"
+        },
+        {
+          "id": "us-3",
+          "heading": {
+            "zh": "联系方式",
+            "en": "Contact details"
+          },
+          "text": {
+            "zh": "有后续联系需求时交换名片；根据具体组织调整正式程度。",
+            "en": "Exchange cards when follow-up is useful, and adapt formality to the organisation."
+          },
+          "sourceIds": [
+            "us-01"
+          ],
+          "kind": "source-summary"
+        }
+      ],
+      "sources": [
+        {
+          "id": "us-01",
+          "title": "American Culture: Business Culture",
+          "publisher": "Mosaica / Cultural Atlas",
+          "url": "https://theculturalatlas.org/american-culture/american-culture-business-culture",
+          "published": "2026",
+          "accessed": "2026-11-16"
+        }
+      ],
+      "reviewedAt": "2026-11-16",
+      "status": "editorial-draft"
+    },
+    {
+      "id": "GB",
+      "iso": "GBR",
+      "name": {
+        "zh": "英国",
+        "en": "United Kingdom"
+      },
+      "region": {
+        "zh": "欧洲",
+        "en": "Europe"
+      },
+      "regionId": "europe",
+      "coordinates": {
+        "longitude": -2,
+        "latitude": 54
+      },
+      "tips": [
+        {
+          "id": "gb-1",
+          "heading": {
+            "zh": "会议安排",
+            "en": "Appointments"
+          },
+          "text": {
+            "zh": "提前预约并遵守约定时间，为安排会面留出较长提前量。",
+            "en": "Book ahead, allow lead time for appointments, and keep to agreed schedules."
+          },
+          "sourceIds": [
+            "gb-01"
+          ],
+          "kind": "source-summary"
+        },
+        {
+          "id": "gb-2",
+          "heading": {
+            "zh": "沟通跟进",
+            "en": "Correspondence"
+          },
+          "text": {
+            "zh": "及时确认来信和邮件，持续保持与潜在伙伴的联系。",
+            "en": "Acknowledge messages promptly and maintain regular contact with potential partners."
+          },
+          "sourceIds": [
+            "gb-01"
+          ],
+          "kind": "source-summary"
+        },
+        {
+          "id": "gb-3",
+          "heading": {
+            "zh": "正式程度",
+            "en": "Formality"
+          },
+          "text": {
+            "zh": "初次商务往来可保持较正式的表达，再随关系调整。",
+            "en": "Start with a relatively formal business tone and adjust as the relationship develops."
+          },
+          "sourceIds": [
+            "gb-01"
+          ],
+          "kind": "source-summary"
+        }
+      ],
+      "sources": [
+        {
+          "id": "gb-01",
+          "title": "United Kingdom — Business Travel",
+          "publisher": "U.S. International Trade Administration",
+          "url": "https://www.trade.gov/country-commercial-guides/united-kingdom-business-travel",
+          "published": "2026-02-03",
+          "accessed": "2026-11-16"
+        }
+      ],
+      "reviewedAt": "2026-11-16",
+      "status": "editorial-draft"
+    },
+    {
+      "id": "DE",
+      "iso": "DEU",
+      "name": {
+        "zh": "德国",
+        "en": "Germany"
+      },
+      "region": {
+        "zh": "欧洲",
+        "en": "Europe"
+      },
+      "regionId": "europe",
+      "coordinates": {
+        "longitude": 10.5,
+        "latitude": 51
+      },
+      "tips": [
+        {
+          "id": "de-1",
+          "heading": {
+            "zh": "会议安排",
+            "en": "Appointments"
+          },
+          "text": {
+            "zh": "会面提前预约，可提前约五分钟到达；如有延误，主动告知。",
+            "en": "Arrange appointments, aim to arrive a few minutes early, and call if delayed."
+          },
+          "sourceIds": [
+            "de-01"
+          ],
+          "kind": "source-summary"
+        },
+        {
+          "id": "de-2",
+          "heading": {
+            "zh": "沟通方式",
+            "en": "Communication"
+          },
+          "text": {
+            "zh": "准备清晰结构与具体信息；直接的建设性批评未必是不礼貌。",
+            "en": "Prepare structured information; direct, constructive criticism need not imply disrespect."
+          },
+          "sourceIds": [
+            "de-01"
+          ],
+          "kind": "source-summary"
+        },
+        {
+          "id": "de-3",
+          "heading": {
+            "zh": "正式称呼",
+            "en": "Titles"
+          },
+          "text": {
+            "zh": "初次交流尊重正式头衔，待对方邀请后再转向随意称呼。",
+            "en": "Respect professional titles initially and wait for an invitation to become informal."
+          },
+          "sourceIds": [
+            "de-01"
+          ],
+          "kind": "source-summary"
+        }
+      ],
+      "sources": [
+        {
+          "id": "de-01",
+          "title": "Germany — Business Travel",
+          "publisher": "U.S. International Trade Administration",
+          "url": "https://www.trade.gov/country-commercial-guides/germany-business-travel",
+          "published": "2025-08-01",
+          "accessed": "2026-11-16"
+        }
+      ],
+      "reviewedAt": "2026-11-16",
+      "status": "editorial-draft"
+    },
+    {
+      "id": "FR",
+      "iso": "FRA",
+      "name": {
+        "zh": "法国",
+        "en": "France"
+      },
+      "region": {
+        "zh": "欧洲",
+        "en": "Europe"
+      },
+      "regionId": "europe",
+      "coordinates": {
+        "longitude": 2.5,
+        "latitude": 46
+      },
+      "tips": [
+        {
+          "id": "fr-1",
+          "heading": {
+            "zh": "初次问候",
+            "en": "Greetings"
+          },
+          "text": {
+            "zh": "商务会面开始和结束时，握手并配合礼貌问候较常见。",
+            "en": "A handshake and a courteous greeting are common at the start and end of meetings."
+          },
+          "sourceIds": [
+            "fr-01"
+          ],
+          "kind": "source-summary"
+        },
+        {
+          "id": "fr-2",
+          "heading": {
+            "zh": "正式程度",
+            "en": "Formality"
+          },
+          "text": {
+            "zh": "尊重约定时间和职务称呼，选择专业的商务着装。",
+            "en": "Respect appointment times and titles, and dress professionally."
+          },
+          "sourceIds": [
+            "fr-01"
+          ],
+          "kind": "source-summary"
+        },
+        {
+          "id": "fr-3",
+          "heading": {
+            "zh": "建立关系",
+            "en": "Relationships"
+          },
+          "text": {
+            "zh": "餐厅里的非正式讨论也可促进工作关系，不必预期每次都有长午餐。",
+            "en": "An informal meal can support working relationships, without expecting a long lunch every time."
+          },
+          "sourceIds": [
+            "fr-01"
+          ],
+          "kind": "source-summary"
+        }
+      ],
+      "sources": [
+        {
+          "id": "fr-01",
+          "title": "France — Business Travel",
+          "publisher": "U.S. International Trade Administration",
+          "url": "https://www.trade.gov/country-commercial-guides/france-business-travel",
+          "published": "2026-05-22",
+          "accessed": "2026-11-16"
+        }
+      ],
+      "reviewedAt": "2026-11-16",
+      "status": "editorial-draft"
+    },
+    {
+      "id": "BR",
+      "iso": "BRA",
+      "name": {
+        "zh": "巴西",
+        "en": "Brazil"
+      },
+      "region": {
+        "zh": "美洲",
+        "en": "Americas"
+      },
+      "regionId": "americas",
+      "coordinates": {
+        "longitude": -52,
+        "latitude": -12
+      },
+      "tips": [
+        {
+          "id": "br-1",
+          "heading": {
+            "zh": "关系建立",
+            "en": "Relationships"
+          },
+          "text": {
+            "zh": "重要合作通常重视面对面接触及同一团队的持续跟进。",
+            "en": "Important relationships often benefit from repeated in-person contact with the same team."
+          },
+          "sourceIds": [
+            "br-01"
+          ],
+          "kind": "source-summary"
+        },
+        {
+          "id": "br-2",
+          "heading": {
+            "zh": "会议安排",
+            "en": "Appointments"
+          },
+          "text": {
+            "zh": "访客应准时，并为城市交通和意外延误预留缓冲。",
+            "en": "Be punctual and build in a buffer for urban traffic and unexpected delays."
+          },
+          "sourceIds": [
+            "br-01"
+          ],
+          "kind": "source-summary"
+        },
+        {
+          "id": "br-3",
+          "heading": {
+            "zh": "礼品与着装",
+            "en": "Gifts and attire"
+          },
+          "text": {
+            "zh": "初次会面如送礼，可选择低价值宣传品；昂贵礼品可能引起误解。",
+            "en": "If bringing a first-meeting gift, choose a modest promotional item; expensive gifts may be misread."
+          },
+          "sourceIds": [
+            "br-01"
+          ],
+          "kind": "source-summary"
+        }
+      ],
+      "sources": [
+        {
+          "id": "br-01",
+          "title": "Brazil — Business Travel",
+          "publisher": "U.S. International Trade Administration",
+          "url": "https://www.trade.gov/country-commercial-guides/brazil-business-travel",
+          "published": "2025-08-21",
+          "accessed": "2026-11-16"
+        }
+      ],
+      "reviewedAt": "2026-11-16",
+      "status": "editorial-draft"
+    }
+  ]
+}
